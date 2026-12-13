@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trusted Handyman Services</title>
+    <meta
+      name="description"
+      content="Trusted and professional handyman services: maintenance, plumbing, decorating and carpentry for your home and office. Get a free quote today." />
+    <meta name="theme-color" content="#ffae00" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Trusted Handyman Services" />
+    <meta
+      property="og:description"
+      content="Professional and reliable handyman services. Get a free quote today." />
+    <link rel="icon" href="img/favicon.png" type="image/png" />
+    <link rel="preload" href="img/hero.webp" as="image" type="image/webp" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      style="display: none"
+      aria-hidden="true">
+      <symbol id="i-telegram" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M21.4 4.3L2.7 11.5c-.9.3-.9 1.5 0 1.8l4.7 1.5 1.8 5.6c.2.7 1.1.9 1.6.4l2.6-2.5 4.7 3.5c.6.4 1.4.1 1.6-.6l3.1-15c.2-.9-.7-1.6-1.5-1.3zM8.6 14.1l9-5.6-7 6.8-.3 3.2z" />
+      </symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.9">
+          <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+        </g>
+        <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" />
+      </symbol>
+      <symbol id="i-google" viewBox="0 0 24 24">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          d="M20 9.5A8.5 8.5 0 1 0 20.5 12H12.5" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+      </symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M13.5 21v-7.5h2.6l.4-3.1h-3V8.5c0-.9.3-1.5 1.6-1.5h1.6V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.3H8v3.1h2.5V21z" />
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M5 9h3v10H5zM6.5 4.5a1.75 1.75 0 110 3.5 1.75 1.75 0 010-3.5zM10 9h2.9v1.4c.5-.9 1.6-1.6 3.1-1.6 3 0 3.7 2 3.7 4.6V19h-3v-5c0-1.2 0-2.6-1.6-2.6S13 12.7 13 14v5h-3z" />
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M6 9l6 6 6-6" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9.5" />
+          <path d="M7.8 12.4l3 3 5.4-6" />
+        </g>
+      </symbol>
+      <symbol id="i-roller" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <rect x="4" y="3" width="14" height="5" rx="1.5" />
+          <path d="M18 5.5h2v5h-8v3.5" />
+          <rect x="10.5" y="14" width="3" height="7" rx="1" />
+        </g>
+      </symbol>
+      <symbol id="i-hammer" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M13.5 4.5l6 6-2.6 2.6-6-6z" />
+          <path d="M10.9 7.1L4.2 17.8a1.8 1.8 0 002.5 2.5L17 13.5" />
+        </g>
+      </symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3.2" />
+          <path
+            d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8" />
+        </g>
+      </symbol>
+      <symbol id="i-faucet" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M4 10h9a3.5 3.5 0 013.5 3.5V15" />
+          <path d="M4 10V6.5h4.5V10M2.5 6.5h7" />
+          <path
+            d="M16.5 18.2c-.9 0-1.6-.7-1.6-1.6 0-1 1.6-2.6 1.6-2.6s1.6 1.6 1.6 2.6c0 .9-.7 1.6-1.6 1.6z" />
+        </g>
+      </symbol>
+      <symbol id="i-toolbox" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <rect x="3" y="8" width="18" height="12" rx="2" />
+          <path
+            d="M9 8V6a1 1 0 011-1h4a1 1 0 011 1v2M3 13.5h18M11 12v3M13 12v3" />
+        </g>
+      </symbol>
+      <symbol id="i-medal" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <circle cx="12" cy="9" r="5.2" />
+          <path d="M8.6 13.6L7 21l5-2.6 5 2.6-1.6-7.4M12 6.4v5" />
+        </g>
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 3.4l2.7 5.4 6 .9-4.3 4.2 1 5.9L12 17l-5.4 2.8 1-5.9-4.3-4.2 6-.9z" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M5 4h4l1.5 4-2 1.5a11 11 0 006 6L16 13.5l4 1.5v4a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z" />
+      </symbol>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="topbar">
+      <div class="topbar-inner">
+        <ul class="social-links" aria-label="Social media">
+          <li>
+            <a href="#" aria-label="Telegram"
+              ><svg
+                class="icon"
+                width="20"
+                height="20"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-telegram" /></svg
+            ></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Instagram"
+              ><svg
+                class="icon"
+                width="20"
+                height="20"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-instagram" /></svg
+            ></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Google"
+              ><svg
+                class="icon"
+                width="20"
+                height="20"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-google" /></svg
+            ></a>
+          </li>
+          <li>
+            <a href="#" aria-label="X (Twitter)"
+              ><svg
+                class="icon"
+                width="18"
+                height="18"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-x" /></svg
+            ></a>
+          </li>
+        </ul>
+        <nav class="topbar-nav" aria-label="Secondary">
+          <ul>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#safety">Safety Policy</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#home" aria-label="Handyman - home">
+          <img src="img/logo.webp" alt="Handyman" width="462" height="102" />
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu">
+          <span class="menu-toggle__bars" aria-hidden="true"></span>
+          <span class="visually-hidden">Menu</span>
+        </button>
+
+        <nav class="primary-nav" id="primary-menu" aria-label="Main">
+          <ul class="menu">
+            <li><a href="#home" aria-current="true">Home</a></li>
+            <li class="has-submenu">
+              <div class="submenu-row">
+                <a href="#services">Services</a>
+                <button
+                  class="submenu-toggle"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="submenu-services"
+                  aria-label="Show services submenu">
+                  <svg
+                    class="icon"
+                    width="18"
+                    height="18"
+                    aria-hidden="true"
+                    focusable="false">
+                    <use href="#i-chevron" />
+                  </svg>
+                </button>
+              </div>
+              <ul class="submenu" id="submenu-services">
+                <li><a href="#maintenance">Maintenance</a></li>
+                <li><a href="#plumbing">Plumbing</a></li>
+                <li><a href="#decorating">Decorating</a></li>
+                <li><a href="#carpentry">Carpentry</a></li>
+              </ul>
+            </li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#news">News</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow eyebrow--light">Trusted handyman services</p>
+          <h1 id="hero-title">Trusted &amp; reliable handyman services</h1>
+          <span class="accent-line" aria-hidden="true"></span>
+          <p class="hero-lead">
+            Professional and reliable handyman services with years of experience
+            in the industry. We are ready to provide the best services to you.
+          </p>
+        </div>
+      </section>
+
+      <section class="services-gallery" aria-label="Popular services">
+        <div class="services-gallery__grid">
+          <article class="service-card" id="maintenance">
+            <img
+              src="img/service-maintenance.webp"
+              alt="Handyman wearing work gloves and a tool belt"
+              width="800"
+              height="472"
+              loading="lazy"
+              decoding="async" />
+            <h2>Maintenance</h2>
+            <p>
+              Professional maintenance and repair services for various equipment
+              with high quality.
+            </p>
+            <a href="#maintenance" class="btn btn--small">Read More</a>
+          </article>
+          <article class="service-card" id="plumbing">
+            <img
+              src="img/service-plumbing.webp"
+              alt="Plumber using a plunger at a kitchen sink"
+              width="800"
+              height="472"
+              loading="lazy"
+              decoding="async" />
+            <h2>Plumbing</h2>
+            <p>
+              Plumbing and water supply services with modern technology and
+              expertise.
+            </p>
+            <a href="#plumbing" class="btn btn--small">Read More</a>
+          </article>
+          <article class="service-card" id="decorating">
+            <img
+              src="img/service-decorating.webp"
+              alt="Paint roller applying blue paint to a wall"
+              width="800"
+              height="472"
+              loading="lazy"
+              decoding="async" />
+            <h2>Decorating</h2>
+            <p>
+              Professional interior and exterior decoration design and execution
+              with quality.
+            </p>
+            <a href="#decorating" class="btn btn--small">Read More</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="split" aria-labelledby="ready-title">
+        <div class="split-inner">
+          <div class="split-text">
+            <p class="eyebrow">Highly experienced handymen</p>
+            <h2 id="ready-title">Ready &amp; Waiting To Assist</h2>
+            <span class="accent-line" aria-hidden="true"></span>
+            <ul class="features">
+              <li class="feature">
+                <svg
+                  class="icon icon--accent"
+                  width="28"
+                  height="28"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-check" />
+                </svg>
+                <h3>Professional and skilled team</h3>
+              </li>
+              <li class="feature">
+                <svg
+                  class="icon icon--accent"
+                  width="28"
+                  height="28"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-check" />
+                </svg>
+                <h3>Fast and accessible services</h3>
+              </li>
+              <li class="feature">
+                <svg
+                  class="icon icon--accent"
+                  width="28"
+                  height="28"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-check" />
+                </svg>
+                <h3>Competitive and fair pricing</h3>
+              </li>
+              <li class="feature">
+                <svg
+                  class="icon icon--accent"
+                  width="28"
+                  height="28"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-check" />
+                </svg>
+                <h3>Quality guarantee on all work</h3>
+              </li>
+            </ul>
+          </div>
+          <img
+            class="split-media"
+            src="img/ready.webp"
+            alt="Handyman in a hard hat with a hammer and tool belt"
+            width="642"
+            height="604"
+            loading="lazy"
+            decoding="async" />
+        </div>
+      </section>
+
+      <section
+        class="split split--reverse"
+        id="about"
+        aria-labelledby="about-title">
+        <div class="split-inner">
+          <img
+            class="split-media"
+            src="img/about.webp"
+            alt="Hands sawing a piece of timber on a workbench"
+            width="700"
+            height="659"
+            loading="lazy"
+            decoding="async" />
+          <div class="split-text">
+            <p class="eyebrow">Highly experienced handymen</p>
+            <h2 id="about-title">Best services in town</h2>
+            <span class="accent-line" aria-hidden="true"></span>
+            <p>
+              We use the best handymen and quality materials to provide you with
+              the best services. Your satisfaction is our priority.
+            </p>
+            <a href="#about" class="btn">Learn more about us</a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="services-detail"
+        id="services"
+        aria-labelledby="services-title">
+        <div class="section-inner">
+          <header class="section-head section-head--center">
+            <h2 id="services-title">Our Services</h2>
+            <span class="accent-line" aria-hidden="true"></span>
+            <p>
+              We provide various repair and maintenance services for your home
+              and office.
+            </p>
+          </header>
+          <ul class="services-grid">
+            <li
+              class="service-box service-box--decorating"
+              id="decorating-service">
+              <svg
+                class="icon icon--accent"
+                width="56"
+                height="56"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-roller" />
+              </svg>
+              <h3>Decorating</h3>
+              <p>
+                Professional interior and exterior decoration design and
+                execution with modern technology.
+              </p>
+            </li>
+            <li class="service-box service-box--carpentry" id="carpentry">
+              <svg
+                class="icon icon--accent"
+                width="56"
+                height="56"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-hammer" />
+              </svg>
+              <h3>Carpentry</h3>
+              <p>
+                Professional door, window, and wooden structure installation
+                with high quality.
+              </p>
+            </li>
+            <li
+              class="service-box service-box--maintenance"
+              id="maintenance-service">
+              <svg
+                class="icon icon--accent"
+                width="56"
+                height="56"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-gear" />
+              </svg>
+              <h3>Maintenance</h3>
+              <p>
+                Periodic maintenance and preventive repairs for equipment and
+                systems.
+              </p>
+            </li>
+            <li class="service-box service-box--plumbing" id="plumbing-service">
+              <svg
+                class="icon icon--accent"
+                width="56"
+                height="56"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-faucet" />
+              </svg>
+              <h3>Plumbing</h3>
+              <p>
+                Plumbing, water supply, and sanitary installation services with
+                expertise.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="help" aria-labelledby="help-title">
+        <div class="help-inner">
+          <img
+            class="split-media"
+            src="img/help.webp"
+            alt="Contractor in a hi-vis vest holding a hard hat and gloves"
+            width="642"
+            height="681"
+            loading="lazy"
+            decoding="async" />
+          <div class="split-text">
+            <p class="eyebrow">Highly experienced handymen</p>
+            <h2 id="help-title">We're Here To Help</h2>
+            <span class="accent-line" aria-hidden="true"></span>
+            <p>
+              With years of experience and a professional team, you can be
+              confident that you're receiving the best services available. We
+              are committed to your satisfaction.
+            </p>
+            <ul class="help-features">
+              <li class="help-item">
+                <svg
+                  class="icon icon--accent"
+                  width="40"
+                  height="40"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-toolbox" />
+                </svg>
+                <h3>Fully equipped with professional tools and safety gear</h3>
+              </li>
+              <li class="help-item">
+                <svg
+                  class="icon icon--accent"
+                  width="40"
+                  height="40"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-medal" />
+                </svg>
+                <h3>
+                  Licensed professionals with international certifications
+                </h3>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="news" id="news" aria-labelledby="news-title">
+        <div class="section-inner">
+          <header class="news-head">
+            <div>
+              <p class="eyebrow">Articles from the workshop</p>
+              <h2 id="news-title">Latest handyman news</h2>
+              <span class="accent-line" aria-hidden="true"></span>
+            </div>
+            <a href="#news" class="btn">Read More News</a>
+          </header>
+          <div class="news-grid">
+            <article class="news-card">
+              <img
+                src="img/news-decking.webp"
+                alt="Wooden decking beside a white house"
+                width="700"
+                height="371"
+                loading="lazy"
+                decoding="async" />
+              <h3><a href="#news">Staining Your Decking</a></h3>
+              <p class="news-meta">
+                <span>282 words</span><span>1.6 min read</span>
+              </p>
+              <span class="accent-line" aria-hidden="true"></span>
+              <p class="news-text">
+                Complete guide on staining and protecting your wooden decking
+                with proper techniques.
+              </p>
+              <a href="#news" class="btn btn--small">Read More</a>
+            </article>
+            <article class="news-card">
+              <img
+                src="img/news-shelves.webp"
+                alt="Wooden floating shelves with plants on a wall"
+                width="700"
+                height="371"
+                loading="lazy"
+                decoding="async" />
+              <h3><a href="#news">The Best Floating Shelves</a></h3>
+              <p class="news-meta">
+                <span>282 words</span><span>1.6 min read</span>
+              </p>
+              <span class="accent-line" aria-hidden="true"></span>
+              <p class="news-text">
+                Guide on choosing and installing modern floating shelves for
+                your home decoration.
+              </p>
+              <a href="#news" class="btn btn--small">Read More</a>
+            </article>
+            <article class="news-card">
+              <img
+                src="img/news-plumbing.webp"
+                alt="Bathtub with a wall-mounted tap"
+                width="700"
+                height="371"
+                loading="lazy"
+                decoding="async" />
+              <h3><a href="#news">Plumbing Certification</a></h3>
+              <p class="news-meta">
+                <span>282 words</span><span>1.6 min read</span>
+              </p>
+              <span class="accent-line" aria-hidden="true"></span>
+              <p class="news-text">
+                Information about professional plumbing certifications and
+                industry standards.
+              </p>
+              <a href="#news" class="btn btn--small">Read More</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-inner">
+          <div class="quote">
+            <p class="eyebrow">Get in touch today</p>
+            <h2 id="contact-title">Receive your free quote</h2>
+            <span class="accent-line" aria-hidden="true"></span>
+
+            <form class="quote-form" novalidate>
+              <div class="field">
+                <label for="fname">First name</label>
+                <input
+                  type="text"
+                  id="fname"
+                  name="fname"
+                  autocomplete="given-name"
+                  required />
+              </div>
+              <div class="field">
+                <label for="lname">Surname</label>
+                <input
+                  type="text"
+                  id="lname"
+                  name="lname"
+                  autocomplete="family-name"
+                  required />
+              </div>
+              <div class="field">
+                <label for="email">Your email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required />
+              </div>
+              <div class="field">
+                <label for="phone">Telephone</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  autocomplete="tel"
+                  required />
+              </div>
+              <div class="field field--full">
+                <label for="message">Your message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required></textarea>
+              </div>
+              <div class="field field--full form-actions">
+                <button type="submit" class="btn">
+                  Submit your quote request
+                </button>
+                <p
+                  class="form-message"
+                  id="form-message"
+                  role="status"
+                  aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+
+          <figure class="testimonial" id="testimonials">
+            <img
+              src="img/testimonial.webp"
+              alt="Portrait of Shona Jones"
+              width="240"
+              height="240"
+              loading="lazy"
+              decoding="async" />
+            <h3 class="testimonial-title">&ldquo;Outstanding Work&rdquo;</h3>
+            <p class="rating" aria-label="Rated 5 out of 5">
+              <svg
+                class="icon icon--accent"
+                width="22"
+                height="22"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-star" /></svg
+              ><svg
+                class="icon icon--accent"
+                width="22"
+                height="22"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-star" /></svg
+              ><svg
+                class="icon icon--accent"
+                width="22"
+                height="22"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-star" /></svg
+              ><svg
+                class="icon icon--accent"
+                width="22"
+                height="22"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-star" /></svg
+              ><svg
+                class="icon icon--accent"
+                width="22"
+                height="22"
+                aria-hidden="true"
+                focusable="false">
+                <use href="#i-star" />
+              </svg>
+              <span class="rating-text">5 / 5</span>
+            </p>
+            <blockquote>
+              <p>
+                The handymen were truly professional and precise. Their work was
+                completed on time and I am completely satisfied with the quality
+                of service provided.
+              </p>
+            </blockquote>
+            <figcaption>Shona Jones</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="call-band" aria-label="Call us">
+        <h2>Highly Qualified, Time Served Professional Handyman</h2>
+        <a class="call-link" href="tel:+18001234567"
+          ><svg
+            class="icon"
+            width="32"
+            height="32"
+            aria-hidden="true"
+            focusable="false">
+            <use href="#i-phone" /></svg
+          ><span>1-800-123-4567</span></a
+        >
+      </section>
+
+      <section class="final-cta" aria-label="Get in touch">
+        <img
+          src="img/logo.webp"
+          alt=""
+          width="462"
+          height="102"
+          loading="lazy" />
+        <div class="cta-buttons">
+          <a href="#contact" class="btn btn--dark-outline"
+            >Chat Directly With Us</a
+          >
+          <a href="#contact" class="btn btn--dark">Book An Appointment</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <nav aria-label="Footer: company">
+          <ul class="footer-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#news">News</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: services">
+          <ul class="footer-list">
+            <li><a href="#carpentry">Carpentry</a></li>
+            <li><a href="#maintenance">Maintenance</a></li>
+            <li><a href="#decorating">Decorating</a></li>
+            <li><a href="#plumbing">Plumbing</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: help">
+          <ul class="footer-list">
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#safety">Safety Policy</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: social">
+          <ul class="footer-list footer-social">
+            <li>
+              <a href="#"
+                ><svg
+                  class="icon icon--accent"
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-facebook" /></svg
+                ><span>Like Us On Facebook</span></a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><svg
+                  class="icon icon--accent"
+                  width="18"
+                  height="18"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-x" /></svg
+                ><span>Follow Us On Twitter</span></a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><svg
+                  class="icon icon--accent"
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-instagram" /></svg
+                ><span>Follow Us On Instagram</span></a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><svg
+                  class="icon icon--accent"
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                  focusable="false">
+                  <use href="#i-linkedin" /></svg
+                ><span>Follow Us On LinkedIn</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <p class="copyright">
+        &copy; 2012 - <span id="year">2026</span> &bull; All Rights Reserved
+      </p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
